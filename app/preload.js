@@ -1,0 +1,2 @@
+const {contextBridge,ipcRenderer}=require('electron');
+contextBridge.exposeInMainWorld('desktop',Object.fromEntries(['read','open','size','ping','update'].map(k=>[k,(...args)=>ipcRenderer.invoke(k,...args)])));

@@ -1,0 +1,10 @@
+{
+  "name": "tnet-coupon-finder",
+  "productName": "TNet Coupon Finder",
+  "version": "1.0.0",
+  "private": true,
+  "main": "main.js",
+  "license": "MIT",
+  "description": "Monitor deals with ALO and beat your last receipt.",
+  "author": "Transformaiton"
+}

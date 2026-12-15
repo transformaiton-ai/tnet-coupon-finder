@@ -1,0 +1,17 @@
+{
+  "id": "tnet-coupon-finder",
+  "name": "TNet Coupon Finder",
+  "version": "1.0.0",
+  "description": "Monitor deals with ALO and beat your last receipt.",
+  "repo": "transformaiton-ai/tnet-coupon-finder",
+  "help": "https://www.transformaiton.net/tools/tnet-coupon-finder",
+  "app": "app",
+  "electron": "45.6.0",
+  "iconWin": "assets/icon.ico",
+  "iconPng": "assets/icon.png",
+  "afterInstall": [
+    "Take the five-step practice tour, then add a monitor in My monitors.",
+    "Keep the window open or minimized for scheduled checks. Use Widget for always-on-top mode.",
+    "No model key needed. Open Sources to manage automatic checks."
+  ]
+}
